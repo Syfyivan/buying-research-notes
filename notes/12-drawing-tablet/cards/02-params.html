@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=540, initial-scale=1.0" />
+  <title>数位板买前深度调研 - 核心参数拆解</title>
+  <link rel="stylesheet" href="../../../templates/card-base.css" />
+  <style>
+    :root {
+      --accent: #4C4E94;
+      --accent-soft: #ECECF8;
+    }
+    table.spec-table {
+      font-size: 11.5px;
+    }
+    table.spec-table th {
+      padding: 7px 8px;
+    }
+    table.spec-table td {
+      padding: 7px 8px;
+      line-height: 1.42;
+    }
+    .list {
+      font-size: 11.8px;
+      gap: 5px;
+      line-height: 1.45;
+    }
+    .box, .box-soft {
+      padding: 10px 12px;
+    }
+    .box-title {
+      font-size: 13px;
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div>
+      <div class="top-bar">
+        <span class="kicker">核心参数拆解</span>
+        <span class="page-num">02 / 04</span>
+      </div>
+      <h1 class="title-sm">拆穿参数内卷：哪些指标真决定手感？</h1>
+      <p class="subtitle">压感数字早已过剩，真正拉开体验差距的是尺寸比例、初始激活压力与驱动稳定</p>
+    </div>
+
+    <div class="content">
+      <table class="spec-table">
+        <thead>
+          <tr>
+            <th style="width: 19%;">核心维度</th>
+            <th style="width: 43%;">真有用（重点看）</th>
+            <th style="width: 38%;">营销噱头 / 常见误区</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="strong">有效面积</span></td>
+            <td><span class="tag-ok">S 号 (6×4")</span> 适合笔记/修图/便携；<span class="tag-ok">M 号 (8×5~10×6")</span> 匹配 24–27 寸屏</td>
+            <td>盲追 <span class="tag-warn">L 号超大板</span>：桌面占地极大，运笔需动用整个大臂，极易手酸</td>
+          </tr>
+          <tr>
+            <td><span class="strong">压感手感</span></td>
+            <td><span class="tag-ok">初始激活压力 IAF</span>（越低轻笔越敏，旗舰 &lt;1g、主流 ~3g）+ 曲线线性度</td>
+            <td>迷信 <span class="tag-warn">16384 级压感</span>：人手对 8192→16384 差异几乎无感，核心看芯片与调校</td>
+          </tr>
+          <tr>
+            <td><span class="strong">报点/倾角</span></td>
+            <td><span class="tag-ok">200–300+ PPS</span> + 5080 LPI + ±60° 倾角，快速拉线不易断触锯齿</td>
+            <td>单看纸面最高报点率，忽略驱动采样稳定度与慢速斜线防抖表现</td>
+          </tr>
+          <tr>
+            <td><span class="strong">笔与连接</span></td>
+            <td><span class="tag-ok">无源免充电磁笔</span> + <span class="tag-ok">有线 Type-C</span> 最低延迟；快捷键/滚轮看个人流派</td>
+            <td>重度画图迷信 <span class="tag-warn">蓝牙无线</span>：延迟常升至 30–50ms，复杂环境偶发跳点</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="grid-2">
+        <div class="box">
+          <div class="box-title">
+            <span>驱动稳定性</span>
+            <span class="tag-warn" style="font-size:11px;">头号隐藏痛点</span>
+          </div>
+          <ul class="list">
+            <li><span class="strong">Windows：</span>Windows Ink 与 WinTab 冲突易现长按圆圈、直线锯齿，常需在驱动内手动开关。</li>
+            <li><span class="strong">macOS：</span>Apple Silicon 更新系统后易掉「辅助功能/输入监控」权限，需重勾重启。</li>
+            <li><span class="strong">Linux/安卓：</span>Linux 优先 Wacom 内核原生或查 OTD 支持表；安卓需确认比例映射。</li>
+          </ul>
+        </div>
+
+        <div class="box-soft">
+          <div class="box-title">
+            <span>板面阻尼与笔芯耗材</span>
+            <span class="tag-ok" style="font-size:11px;">长期体验</span>
+          </div>
+          <ul class="list">
+            <li><span class="strong">磨砂纸感面：</span>沙沙阻尼强、控线稳，但笔芯消耗偏快（重手画师几周换一根）。</li>
+            <li><span class="strong">偏滑板面：</span>笔芯耐用但易打滑，可换<span class="strong">毛毡笔芯</span>适度增加阻尼。</li>
+            <li><span class="strong">耗材成本：</span>原装标准芯多为 ¥2–6/根；<span class="strong">磨斜磨尖必须及时换</span>，否则刮花板面。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>数位板 · 硬参数与隐藏痛点</span>
+      <span>左滑看主流机型客观横评 →</span>
+    </div>
+  </div>
+</body>
+</html>
