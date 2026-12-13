@@ -92,7 +92,11 @@ def find_brand_leaks(text: str) -> list[str]:
             if re.search(rf"(?<![A-Za-z]){re.escape(brand)}(?![A-Za-z])", text, flags=re.I):
                 hits.append(brand)
         else:
-            if brand in text:
+            if brand == "苹果":
+                cleaned = re.sub(r"苹果[肌泥汁醋派]", "", text)
+                if "苹果" in cleaned:
+                    hits.append(brand)
+            elif brand in text:
                 hits.append(brand)
     return hits
 
