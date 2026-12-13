@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>06 选购清单卡 - 按预算与场景抄作业</title>
+  <link rel="stylesheet" href="../../../templates/card-base.css" />
+  <style>
+    :root {
+      --accent: #C4682D;
+      --accent-soft: #FBEFE6;
+    }
+    table.spec-table th {
+      padding: 6.5px 8px;
+      font-size: 11.6px;
+    }
+    table.spec-table td {
+      padding: 6.5px 8px;
+      font-size: 11.4px;
+      line-height: 1.4;
+    }
+    .col-budget {
+      width: 78px;
+      font-weight: 800;
+      color: var(--accent) !important;
+      white-space: nowrap;
+    }
+    .col-scene {
+      width: 112px;
+      font-weight: 700;
+      color: var(--ink) !important;
+    }
+    .check-box {
+      padding: 9px 12px;
+    }
+    .check-box .box-title {
+      font-size: 12.8px;
+      margin-bottom: 5px;
+    }
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4.5px;
+      font-size: 11.6px;
+      line-height: 1.44;
+      color: var(--ink-secondary);
+    }
+    .check-list li {
+      padding-left: 17px;
+      position: relative;
+    }
+    .check-list li::before {
+      content: "☑";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--ok);
+      font-weight: 700;
+    }
+    .tip-bar {
+      padding: 8.5px 12px;
+      font-size: 11.6px;
+      line-height: 1.46;
+      color: var(--ink-secondary);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div>
+      <div class="top-bar">
+        <span class="kicker">按预算与场景抄作业</span>
+        <span class="page-num">06 / 06</span>
+      </div>
+      <h1 class="title-sm">怎么挑总结：对号入座 + 下单前核验 4 项</h1>
+      <p class="subtitle">不追求一步到位的大全套，把预算花在电机、防溅钟罩与顺手调速上最值。</p>
+    </div>
+
+    <div class="content">
+      <table class="spec-table">
+        <thead>
+          <tr>
+            <th>预算段</th>
+            <th>典型厨房场景</th>
+            <th>直接参考型号方向</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-budget">¥120–220</td>
+            <td class="col-scene">偶尔辅食 / 怕吃灰试水</td>
+            <td><span class="strong">美家(MD) MJ-BH60E100</span>（500W入门），点动用、不硬磕硬物。</td>
+          </tr>
+          <tr>
+            <td class="col-budget">¥220–350</td>
+            <td class="col-scene">纯打浓汤 / 极简少配件</td>
+            <td><span class="strong">松家(SX) MX-GS1</span>（600W 4叶刀+壁挂架），免除多余杯碗收纳烦恼。</td>
+          </tr>
+          <tr>
+            <td class="col-budget">¥430–800</td>
+            <td class="col-scene">高频浓汤 / 绞肉 / 乳化主力</td>
+            <td>求务实选 <span class="strong">博家(BL) MQ5235</span> 或 <span class="strong">德系B家(BS) MS61B6170</span>；求单手防溅选 <span class="strong">博家(BL) MQ7035X</span>。</td>
+          </tr>
+          <tr>
+            <td class="col-budget">¥1900+</td>
+            <td class="col-scene">重度西餐 / 法甜甘纳许</td>
+            <td><span class="strong">瑞士BMX M200</span>（交流电机长寿、少泡乳化、一冲即净）；非高频慎入。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="box-ok check-box">
+        <div class="box-title"><span class="tag-ok">✓ 下单前 4 项必查核验清单</span></div>
+        <ul class="check-list">
+          <li><span class="strong">国标与材质：</span>确认有 3C 认证（GB 4706.30），明确标注 304 不锈钢一体搅拌杆（GB 4806.9）。</li>
+          <li><span class="strong">配件做减法：</span>最实用组合 = <span class="strong">主机 + 搅拌杆 + 深量杯（按需加 500ml 切碎碗）</span>；已有电动打蛋机无需买打蛋头，薯泥器/切丝盘慎加钱。</li>
+          <li><span class="strong">主力买有线：</span>无线便携款只适合轻奶昔或外出，家用主力浓汤/绞肉直接买有线款。</li>
+          <li><span class="strong">护机三铁律：</span>刀头没入液面再通电；硬物点动≤30秒；接口不泡水、倒置沥干。</li>
+        </ul>
+      </div>
+
+      <div class="box-soft tip-bar">
+        <span class="strong">最后确认一次需求：</span>高频「锅里直打浓汤 / 少量辅食 / 酱汁乳化」买搅拌棒；每天「免滤生打豆浆 / 干磨五谷坚果」直接买破壁机。
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>收藏备用 · 理性对比不花冤枉钱</span>
+      <span>10 搅拌棒 · 06/06</span>
+    </div>
+  </div>
+</body>
+</html>
