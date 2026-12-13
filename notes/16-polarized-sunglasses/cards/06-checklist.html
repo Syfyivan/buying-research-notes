@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>按场景选购、近视方案与到手验货清单</title>
+  <link rel="stylesheet" href="../../../templates/card-base.css" />
+  <style>
+    :root {
+      --accent: #9E622B;
+      --accent-soft: #F9EFE4;
+    }
+    table.spec-table th {
+      padding: 6px 7px;
+      font-size: 11px;
+    }
+    table.spec-table td {
+      padding: 6px 7px;
+      font-size: 11.2px;
+      line-height: 1.38;
+    }
+    .scene-badge {
+      display: inline-block;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 11px;
+      white-space: nowrap;
+    }
+    .step-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4.5px;
+      font-size: 11.5px;
+      line-height: 1.42;
+      color: var(--ink-secondary);
+    }
+    .step-list li {
+      display: flex;
+      gap: 7px;
+      align-items: flex-start;
+    }
+    .step-num {
+      flex-shrink: 0;
+      width: 17px;
+      height: 17px;
+      border-radius: 999px;
+      background: var(--ok);
+      color: #FFFFFF;
+      font-size: 10.5px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div>
+      <div class="top-bar">
+        <span class="kicker">按场景抄作业 · 买前速查</span>
+        <span class="page-num">06 / 06</span>
+      </div>
+      <h1 class="title-sm">怎么挑最省心？场景方案 + 近视党解法 + 验货</h1>
+    </div>
+
+    <div class="content" style="gap: 8.5px;">
+      <table class="spec-table">
+        <thead>
+          <tr>
+            <th style="width: 106px;">场景与预算</th>
+            <th style="width: 186px;">推荐配置路线</th>
+            <th>核心注意点</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="scene-badge">通勤 / 随身带</span><br />150–400 元</td>
+            <td>轻量尼龙偏光或折叠款<br />Cat.2–3 · 灰/茶色</td>
+            <td>优先核对尼龙片；小包选折叠款，注意双手轻开合护铰链。</td>
+          </tr>
+          <tr>
+            <td><span class="scene-badge">晴天无 HUD 开车</span><br />350–850 元</td>
+            <td>尼龙偏光 Cat.3 + <span class="strong">内侧 AR 膜</span><br />灰色 / 茶色</td>
+            <td>过滤路面与引擎盖眩光极爽；进长隧道前提前摘下防暗盲。</td>
+          </tr>
+          <tr>
+            <td><span class="scene-badge">带 HUD / 液晶车</span><br />400–1200 元</td>
+            <td><span class="strong">非偏光 UV400</span> · Cat.2–3<br />尼龙或 G-15 玻璃</td>
+            <td>彻底避开偏振黑屏与前挡彩虹纹；灰/墨绿片不干扰红绿灯。</td>
+          </tr>
+          <tr>
+            <td><span class="scene-badge">钓鱼 / 骑行徒步</span><br />50–1500 元</td>
+            <td>PC 或尼龙偏光 Cat.3<br />高包覆防滑框</td>
+            <td>选抗冲击材质+防滑鼻托；<span class="tag-warn">严禁戴 Cat.4 雪山镜上路</span>。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="box-soft" style="padding: 9px 12px;">
+        <div class="box-title" style="margin-bottom: 4px;">
+          <span>近视党 4 种方案速选</span>
+          <span style="font-size: 11px; color: var(--accent); font-weight: 700;">别被变色片坑</span>
+        </div>
+        <ul class="list" style="gap: 3.5px; font-size: 11.4px;">
+          <li><span class="strong">磁吸夹片：</span>通勤/短途性价比高、进隧道单手一秒摘；略增鼻梁负重且侧边微漏光。</li>
+          <li><span class="strong">套镜(OTG)：</span>直接套原框外、防侧光便宜，但双层厚重显笨、易有夹层反光。</li>
+          <li><span class="strong">定制近视太阳镜：</span>光学与颜值最佳；<span class="tag-warn">＞400 度选小框避高弯度框</span>（防边缘畸变头晕）。</li>
+          <li><span class="strong">变色镜片：</span>步行无感省心，但<span class="tag-warn">车内挡风玻璃挡 UV 致普通变色片几乎不变深</span>，开车须选可见光车内变色款。</li>
+        </ul>
+      </div>
+
+      <div class="box-ok" style="padding: 9.5px 12px;">
+        <div class="box-title" style="color: var(--ok); margin-bottom: 5px;">
+          <span>到手 4 步验货清单（撕膜剪标前必做）</span>
+        </div>
+        <ul class="step-list">
+          <li><span class="step-num">1</span><span><span class="strong">核国标吊牌：</span>明确标注 <span class="strong">GB 39552.1-2020</span>、<span class="strong">UV400</span> 及 <span class="strong">Cat.2 / Cat.3</span> 类别。</span></li>
+          <li><span class="step-num">2</span><span><span class="strong">实测车机屏：</span>对 LCD 屏旋转 90° 验偏光；<span class="strong">务必戴上坐进驾驶位试看 HUD 与仪表盘</span>。</span></li>
+          <li><span class="step-num">3</span><span><span class="strong">查光学畸变：</span>镜片距眼 30cm 扫视门框直线，轻晃时线条平直无波浪变形才合格。</span></li>
+          <li><span class="step-num">4</span><span><span class="strong">试亚洲贴合：</span>低头轻甩不滑落、大笑不顶颧骨、眨眼不扫睫毛，满意再撕保护膜。</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>建议收藏 · 买太阳镜/偏光镜前直接对照</span>
+      <span>06 / 06</span>
+    </div>
+  </div>
+</body>
+</html>
