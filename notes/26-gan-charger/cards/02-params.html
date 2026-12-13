@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=540, initial-scale=1.0" />
+  <title>氮化镓快充头买前深度调研 - 协议真相与核心参数</title>
+  <link rel="stylesheet" href="../../../templates/card-base.css" />
+  <style>
+    :root {
+      --accent: #38588A;
+      --accent-soft: #EAEFF8;
+    }
+    table.spec-table {
+      font-size: 11px;
+    }
+    table.spec-table th {
+      padding: 6px 7px;
+    }
+    table.spec-table td {
+      padding: 6px 7px;
+      line-height: 1.36;
+    }
+    .box, .box-soft {
+      padding: 9px 11px;
+    }
+    .box-title {
+      font-size: 12.5px;
+      margin-bottom: 4px;
+    }
+    .list {
+      font-size: 11.2px;
+      gap: 4px;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div>
+      <div class="top-bar">
+        <span class="kicker">核心参数 & 协议真相</span>
+        <span class="page-num">02 / 06</span>
+      </div>
+      <h1 class="title-sm">为什么买 100W 氮化镓，充手机却只有 18W？</h1>
+      <p class="subtitle">瓦数只是上限，真正决定充电速度与体验的是协议握手、多口分配、断连与线材</p>
+    </div>
+
+    <div class="content">
+      <table class="spec-table">
+        <thead>
+          <tr>
+            <th style="width: 19%;">核心维度</th>
+            <th style="width: 42%;">真有用（买前必核对）</th>
+            <th style="width: 39%;">最常见误区 / 踩坑点</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="strong">公有协议</span></td>
+            <td><span class="tag-ok">PD 3.0 / PD 3.1 (140W EPR) + PPS</span>（果家/三s/本/NS通用）+ <span class="tag-ok">UFCS</span>（国产互通约 33–63W）</td>
+            <td>只看总瓦数，漏看 <span class="tag-warn">5A PPS</span>（三s 45W 刚需）与 <span class="tag-warn">15V 档</span>（任家掌机底座刚需）</td>
+          </tr>
+          <tr>
+            <td><span class="strong">私有协议墙</span></td>
+            <td>粗粮澎湃（<span class="tag-ok">酷家兼容最好</span>）、菊厂 SCP/FCP、绿厂 VOOC、蓝厂 FC 多需原厂或授权协议</td>
+            <td>第三方百瓦头插菊/绿/蓝厂手机，无 UFCS 时往往只能降级跑 <span class="tag-warn">10–18W 慢充</span></td>
+          </tr>
+          <tr>
+            <td><span class="strong">多口分配与断连</span></td>
+            <td>查清齐插分配表（如 100W 拆 65+30W 或 45+30+20W）及<span class="tag-ok">独立降压/ADC 少断连</span></td>
+            <td>普通多口插拔新设备全口<span class="tag-warn">断电 1–2 秒重握手</span>，接路由器/硬盘盒等无电池设备会直接重启</td>
+          </tr>
+          <tr>
+            <td><span class="strong">安全与线材</span></td>
+            <td>认准 <span class="tag-ok">3C 强制认证</span>（GB 4943.1-2022）、灌胶温控不降频、超 60W 必用 <span class="tag-ok">5A E-Marker 线</span></td>
+            <td>拿普通 3A 双 C 线充百瓦本被<span class="tag-warn">锁死 60W</span>；厚重方块头悬插老墙插极易垂头打火</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="grid-2">
+        <div class="box">
+          <div class="box-title">
+            <span>各阵营第三方快充底线</span>
+            <span class="tag-accent" style="font-size:10.5px;">按机查表</span>
+          </div>
+          <ul class="list">
+            <li><span class="strong">果家 / Win本 / NS：</span>通吃标准 PD 3.0/3.1，第三方体验最接近原厂。</li>
+            <li><span class="strong">粗粮系手机：</span>选酷家或带 100W PPS 头，可达 67–120W 高速回血。</li>
+            <li><span class="strong">三s / 蓝厂新机：</span>紧盯 <span class="strong">5A PPS</span> 档位，可触发 45W–高速公有快充。</li>
+            <li><span class="strong">菊厂 / 绿厂 / 耀家：</span>必选通过 <span class="strong">UFCS 认证</span>头，约 33–44W+ 告别 18W。</li>
+          </ul>
+        </div>
+
+        <div class="box-soft">
+          <div class="box-title">
+            <span>墙插重心与散热取舍</span>
+            <span class="tag-warn" style="font-size:10.5px;">物理规律</span>
+          </div>
+          <ul class="list">
+            <li><span class="strong">超薄卡片 / 轻量头：</span>重心贴墙不易掉，但散热容积小、满载表面偏烫。</li>
+            <li><span class="strong">大瓦数方块头（>220g）：</span>插松垮墙插极易下坠松脱打火，建议插排插平放。</li>
+            <li><span class="strong">AC 延长线桌面站：</span>把机身移到桌面，彻底根治掉头且三脚地线防本子麻手。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>氮化镓快充头 · 协议壁垒与硬指标</span>
+      <span>左滑看 65W–100W 型号实评 →</span>
+    </div>
+  </div>
+</body>
+</html>
