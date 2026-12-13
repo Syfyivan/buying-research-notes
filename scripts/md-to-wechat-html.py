@@ -18,8 +18,9 @@ RAW_BASE = "https://raw.githubusercontent.com/Syfyivan/buying-research-notes/mai
 
 
 def convert_inline(text: str, note_rel_posix: str) -> str:
-    # Escape HTML first
+    # Escape HTML first, then allow safe line breaks (<br> / <br />) used in Markdown tables
     escaped = html.escape(text, quote=False)
+    escaped = re.sub(r"&lt;br\s*/?&gt;", "<br />", escaped, flags=re.I)
 
     # Inline images ![alt](src)
     def repl_img(match: re.Match[str]) -> str:
