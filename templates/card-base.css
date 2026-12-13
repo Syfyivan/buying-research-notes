@@ -33,7 +33,7 @@ html, body {
 .card {
   width: 540px;
   height: 720px;
-  padding: 26px 26px 20px;
+  padding: 24px 24px 18px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -45,7 +45,7 @@ html, body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .kicker {
@@ -69,7 +69,7 @@ html, body {
 }
 
 .title {
-  font-size: 27px;
+  font-size: 26px;
   line-height: 1.24;
   font-weight: 800;
   color: var(--ink);
@@ -77,16 +77,16 @@ html, body {
 }
 
 .title-sm {
-  font-size: 22px;
-  line-height: 1.28;
+  font-size: 21px;
+  line-height: 1.26;
   font-weight: 800;
   color: var(--ink);
 }
 
 .subtitle {
-  margin-top: 6px;
-  font-size: 13.5px;
-  line-height: 1.5;
+  margin-top: 5px;
+  font-size: 13px;
+  line-height: 1.48;
   color: var(--ink-secondary);
 }
 
@@ -94,14 +94,14 @@ html, body {
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  margin-top: 12px;
+  gap: 9px;
+  margin-top: 10px;
   min-height: 0;
 }
 
 .hero-frame {
   width: 100%;
-  height: 295px;
+  height: 290px;
   border-radius: 16px;
   overflow: hidden;
   border: 1px solid var(--border);
@@ -122,44 +122,94 @@ html, body {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 13px;
-  padding: 12px 14px;
+  padding: 11px 13px;
 }
 
 .box-soft {
   background: var(--surface-alt);
   border: 1px solid var(--border);
   border-radius: 13px;
-  padding: 11px 14px;
+  padding: 10px 13px;
 }
 
 .box-warn {
   background: var(--warn-soft);
   border: 1px solid #F3C8C2;
   border-radius: 13px;
-  padding: 11px 14px;
+  padding: 10px 13px;
 }
 
 .box-ok {
   background: var(--ok-soft);
   border: 1px solid #C1E2D1;
   border-radius: 13px;
-  padding: 11px 14px;
+  padding: 10px 13px;
 }
 
 .box-title {
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 800;
   color: var(--ink);
-  margin-bottom: 6px;
+  margin-bottom: 5px;
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
 
+/* Detailed per-model card component for Cards 03 & 04 */
+.model-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3.5px solid var(--accent);
+  border-radius: 12px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.model-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.model-name {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.model-price {
+  flex-shrink: 0;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+.model-specs {
+  font-size: 11.5px;
+  line-height: 1.42;
+  color: var(--muted);
+  background: var(--surface-alt);
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.model-meta {
+  font-size: 12px;
+  line-height: 1.46;
+  color: var(--ink-secondary);
+}
+
 .grid-2 {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 10px;
+  gap: 9px;
 }
 
 .grid-3 {
@@ -171,15 +221,15 @@ html, body {
 .pill-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 7px;
+  gap: 6px;
 }
 
 .pill {
-  padding: 5px 10px;
+  padding: 4px 9px;
   border-radius: 8px;
   background: var(--surface);
   border: 1px solid var(--border);
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 600;
   color: var(--ink-secondary);
 }
@@ -197,7 +247,7 @@ table.spec-table {
   border-radius: 12px;
   overflow: hidden;
   border: 1px solid var(--border);
-  font-size: 12px;
+  font-size: 11.5px;
 }
 
 table.spec-table th {
@@ -205,15 +255,15 @@ table.spec-table th {
   color: var(--ink);
   font-weight: 700;
   text-align: left;
-  padding: 8px 9px;
+  padding: 7px 8px;
   border-bottom: 1px solid var(--border);
 }
 
 table.spec-table td {
-  padding: 7.5px 9px;
+  padding: 6.5px 8px;
   border-bottom: 1px solid #F0EBE1;
   color: var(--ink-secondary);
-  line-height: 1.4;
+  line-height: 1.38;
   vertical-align: top;
 }
 
@@ -225,14 +275,14 @@ table.spec-table tr:last-child td {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  font-size: 12.5px;
-  line-height: 1.48;
+  gap: 5px;
+  font-size: 12px;
+  line-height: 1.46;
   color: var(--ink-secondary);
 }
 
 .list li {
-  padding-left: 14px;
+  padding-left: 13px;
   position: relative;
 }
 
@@ -255,9 +305,14 @@ table.spec-table tr:last-child td {
   font-weight: 700;
 }
 
+.tag-accent {
+  color: var(--accent);
+  font-weight: 700;
+}
+
 .footer {
-  margin-top: 10px;
-  padding-top: 9px;
+  margin-top: 8px;
+  padding-top: 8px;
   border-top: 1px solid var(--border);
   display: flex;
   align-items: center;
