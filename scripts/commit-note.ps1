@@ -50,19 +50,19 @@ try {
 
   $pushed = $false
   for ($attempt = 1; $attempt -le 4; $attempt++) {
-    git pull --rebase origin main
-    if ($LASTEXITCODE -ne 0) {
-      git rebase --abort 2>$null
-      throw "git pull --rebase failed on attempt $attempt"
-    }
-
     git push origin main
     if ($LASTEXITCODE -eq 0) {
       $pushed = $true
       break
     }
 
-    Write-Output "git push attempt $attempt failed, retrying after rebase..."
+    Write-Output "git push attempt $attempt failed, trying rebase --autostash..."
+    git pull --rebase --autostash origin main
+    if ($LASTEXITCODE -ne 0) {
+      git rebase --abort 2>$null
+      throw "git pull --rebase --autostash failed on attempt $attempt"
+    }
+
     Start-Sleep -Seconds (2 * $attempt)
   }
 
