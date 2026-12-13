@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>06 清单卡 - 按预算与痛点选购速查</title>
+  <link rel="stylesheet" href="../../../templates/card-base.css" />
+  <style>
+    :root {
+      --accent: #B36A2E;
+      --accent-soft: #FAF0E6;
+    }
+    table.spec-table th {
+      padding: 6px 7px;
+      font-size: 11.2px;
+    }
+    table.spec-table td {
+      padding: 6px 7px;
+      font-size: 11px;
+      line-height: 1.38;
+    }
+    .col-budget {
+      width: 78px;
+      font-weight: 800;
+      color: var(--accent) !important;
+      white-space: nowrap;
+    }
+    .col-scene {
+      width: 108px;
+      font-weight: 700;
+      color: var(--ink) !important;
+    }
+    .check-box {
+      padding: 9px 12px;
+    }
+    .check-box .box-title {
+      font-size: 12.5px;
+      margin-bottom: 5px;
+    }
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 11.4px;
+      line-height: 1.42;
+      color: var(--ink-secondary);
+    }
+    .check-list li {
+      padding-left: 17px;
+      position: relative;
+    }
+    .check-list li::before {
+      content: "☑";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--ok);
+      font-weight: 700;
+    }
+    .tip-bar {
+      padding: 8.5px 12px;
+      font-size: 11.4px;
+      line-height: 1.44;
+      color: var(--ink-secondary);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div>
+      <div class="top-bar">
+        <span class="kicker">抄作业指南与核验清单</span>
+        <span class="page-num">06 / 06</span>
+      </div>
+      <h1 class="title-sm">按人数与痛点对号入座，下单前查 5 项</h1>
+      <p class="subtitle">先定每天喝多少、最忍不了“吵 / 糊底 / 懒洗”哪一项，再按预算对号入座最稳。</p>
+    </div>
+
+    <div class="content">
+      <table class="spec-table">
+        <thead>
+          <tr>
+            <th>预算段</th>
+            <th>核心场景 / 痛点</th>
+            <th>选型参考方向（安全代称）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-budget">¥150–350</td>
+            <td class="col-scene">独居/情侣 1–2 人</td>
+            <td>选<span class="strong">大y SM06</span>（0.8L 带外罩）或<span class="strong">小x PBJ 0.6L</span>入门款；干豆提前泡水更细腻。</td>
+          </tr>
+          <tr>
+            <td class="col-budget">¥300–550</td>
+            <td class="col-scene">小家怕糊底+怕吵</td>
+            <td>怕粘底选<span class="strong">美家 MJ-PB80S2</span>（陶瓷釉+隔音罩）；要无刷大容量看<span class="strong">九家 B1</span>（0 涂层 1.75L）。</td>
+          </tr>
+          <tr>
+            <td class="col-budget">¥500–650</td>
+            <td class="col-scene">3–5 人洁癖怕藏垢</td>
+            <td>选<span class="strong">苏家 SP902S</span>：1.75L + 可拆洗刀座，彻底洗刀背；接受偏重与高速噪音。</td>
+          </tr>
+          <tr>
+            <td class="col-budget">¥600–1100</td>
+            <td class="col-scene">拒涂层防糊 / 柔音</td>
+            <td>物理防糊选<span class="strong">蓝b PB08</span>（蒸汽加热）；无刷柔音质感选<span class="strong">西w WPB15J37-W</span>（纯钛 0 涂层）。</td>
+          </tr>
+          <tr>
+            <td class="col-budget">¥1500+</td>
+            <td class="col-scene">彻底不想刷杯懒人</td>
+            <td>选<span class="strong">九家 太空 Y1</span>（自动喷洗热烘）；前提是台面够深、用纯净水且愿按克称料。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="box-ok check-box">
+        <div class="box-title"><span class="tag-ok">✓ 下单前最后核对 5 项硬指标</span></div>
+        <ul class="check-list">
+          <li><span class="strong">拆看双功率：</span>核实独立「搅拌功率」（主力机 ≥800W），别被总功率或加热瓦数误导。</li>
+          <li><span class="strong">按热饮上限买：</span>1–2 人选 0.6–0.8L，3–5 人选 1.2–1.4L+，买太大单人打易空转糊底。</li>
+          <li><span class="strong">盯死降噪与底盘：</span>早起优先 BLDC 无刷或厚隔音罩；怕刷锅选陶瓷釉、蒸汽或可拆刀座。</li>
+          <li><span class="strong">核对国标与 3C：</span>认准 3C（GB 4706.30）及食品接触材质（GB 4806.5 / .9 / .10）。</li>
+          <li><span class="strong">牢记防吃灰用法：</span>先水后料、出浆加糖奶、用完立刻冲刷、杯底导电口严禁泡水。</li>
+        </ul>
+      </div>
+
+      <div class="box-soft tip-bar">
+        <span class="strong">买前灵魂一问：</span>你每周真的会打 3 次以上免滤豆浆/五谷糊吗？如果只是偶尔打南瓜浓汤或做少量辅食，冲水 10 秒即净的手持搅拌棒反而更不吃灰。
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>收藏备用 · 理性对比不花冤枉钱</span>
+      <span>19 破壁机 · 06/06</span>
+    </div>
+  </div>
+</body>
+</html>
