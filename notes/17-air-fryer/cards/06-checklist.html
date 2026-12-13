@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>06 选购清单卡 - 按预算与场景抄作业</title>
+  <link rel="stylesheet" href="../../../templates/card-base.css" />
+  <style>
+    :root {
+      --accent: #C45C2E;
+      --accent-soft: #FBECE5;
+    }
+    table.spec-table th {
+      padding: 6.5px 8px;
+      font-size: 11.4px;
+    }
+    table.spec-table td {
+      padding: 6.5px 8px;
+      font-size: 11.2px;
+      line-height: 1.4;
+    }
+    .col-budget {
+      width: 76px;
+      font-weight: 800;
+      color: var(--accent) !important;
+      white-space: nowrap;
+    }
+    .col-scene {
+      width: 108px;
+      font-weight: 700;
+      color: var(--ink) !important;
+    }
+    .check-box {
+      padding: 9.5px 12px;
+    }
+    .check-box .box-title {
+      font-size: 12.4px;
+      margin-bottom: 5px;
+    }
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4.5px;
+      font-size: 11.4px;
+      line-height: 1.42;
+      color: var(--ink-secondary);
+    }
+    .check-list li {
+      padding-left: 17px;
+      position: relative;
+    }
+    .check-list li::before {
+      content: "☑";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--ok);
+      font-weight: 700;
+    }
+    .tip-bar {
+      padding: 9px 12px;
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: var(--ink-secondary);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div>
+      <div class="top-bar">
+        <span class="kicker">预算抄作业 · 下单前核验清单</span>
+        <span class="page-num">06 / 06</span>
+      </div>
+      <h1 class="title-sm">按家庭人数与预算对号入座，照这 4 项查</h1>
+      <p class="subtitle">两三百元就能买到稳妥主力，把钱花在金属内腔、方形面积与上下双热源最实在。</p>
+    </div>
+
+    <div class="content">
+      <table class="spec-table">
+        <thead>
+          <tr>
+            <th>预算段</th>
+            <th>典型场景</th>
+            <th>抄作业方向（安全代称 + 型号）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-budget">¥170–280</td>
+            <td class="col-scene">1–2人试水 / 极简解馋</td>
+            <td>认准 <span class="strong">4.5–5.5L 起步</span>：山b <span class="strong">SB-D18</span>（机械入门）或 九家(JY) <span class="strong">KL55-VF735</span>（金属腔顶视窗）。</td>
+          </tr>
+          <tr>
+            <td class="col-budget">¥250–450</td>
+            <td class="col-scene">2–4人主力（最稳甜点）</td>
+            <td>智能控温看 <span class="strong">粗粮家 MAF07</span>；大火力双热源免翻面看 <span class="strong">苏家(SBE) KD60D872</span> 或 <span class="strong">美家(MD) KZC6502</span>。</td>
+          </tr>
+          <tr>
+            <td class="col-budget">¥280–600</td>
+            <td class="col-scene">母婴健康 / 拒绝化学涂层</td>
+            <td>耐造抗摔选 <span class="strong">利r KZ-J6569</span>（304 全钢，需油纸防粘）；爱全景可视选 <span class="strong">九家(JY) VG-UL2103</span>（全玻璃，偏沉）。</td>
+          </tr>
+          <tr>
+            <td class="col-budget">¥550–900+</td>
+            <td class="col-scene">看重稳定烤色与洗碗机</td>
+            <td><span class="strong">飞家(FLP) HD9257 / NA230</span>：专利海星底盘受热极匀、涂层扎实，适合预算充裕党。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="box-ok check-box">
+        <div class="box-title"><span class="tag-ok">✓ 下单前必核验的 4 件事</span></div>
+        <ul class="check-list">
+          <li><span class="strong">内腔与安全：</span>确认有 3C（GB 4706.14）、抽篮断电记忆，直接问客服<span class="strong">“内腔是不是全金属”</span>，排除塑料腔。</li>
+          <li><span class="strong">买大买方不买小圆：</span>1–2人至少 4.5–5.5L，3–4人选 5.5–6.5L+ <span class="strong">方形炸篮</span>，单层铺开才能烤出脆皮。</li>
+          <li><span class="strong">诚实选内胆：</span>图省心好洗选大牌 PTFE/陶瓷釉（1–2年换篮）；极度反感涂层再接受不锈钢粘底或玻璃沉重。</li>
+          <li><span class="strong">先量台面与插座：</span>6L+ 机型普遍宽深 30–38cm、重 5–7kg，背部需留 ≥10cm 散热口与前方抽拉空间。</li>
+        </ul>
+      </div>
+
+      <div class="box-soft tip-bar">
+        <span class="strong">买前灵魂一问：</span>你最常做的是「10 分钟复脆半成品 / 烤翅蛋挞烤红薯」还是「戚风蛋糕 / 欧包 / 多人硬烘焙」？前者空气炸锅极香，后者请直接买 30L+ 台式或嵌入式烤箱。
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>收藏备用 · 选对内腔、面积与热源，不交智商税</span>
+      <span>17 空气炸锅 · 06/06</span>
+    </div>
+  </div>
+</body>
+</html>
