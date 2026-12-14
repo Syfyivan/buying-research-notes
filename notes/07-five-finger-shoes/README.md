@@ -1,32 +1,27 @@
-# 07 · 五指鞋（赤足鞋 / 分趾功能鞋）买前深度调研笔记（v2 防限流版）
+# 07 · 五指鞋（赤足鞋 / 分趾功能鞋）买前深度调研笔记（v3 真机实拍 9 卡版）
 
-> **一句话结论**：五指鞋（零落差、超薄大底、独立分趾）在**健身房力量训练（深蹲/硬拉）、溯溪涉水与短距赤足过渡**中表现突出，但**几乎零缓震、绝非人人适合**——水泥路长跑、大体重暴走或足底筋膜炎/跟腱痛急性期极易受伤；买前务必按**最长脚趾（希腊脚量二趾）**精准量码、选对大底橡胶配方，并预留 4 周以上过渡期。
+> **一句话结论**：五指鞋（零落差、超薄大底、独立分趾）在**健身房力量训练（深蹲/硬拉）、硬核溯溪涉水与短距赤足过渡**中表现突出，但**几乎零缓震、绝非人人适合**——水泥路盲跑、大体重暴走或足底筋膜炎/跟腱痛急性期极易受伤；买前务必按**最长脚趾（希腊脚量二趾）**精准量码、选对大底橡胶配方，并留足 4–8 周适应过渡期。
 >
-> *v2 升级说明：全套图文均采用圈内通用安全代称（`V家(VFF)`、`迪家(DKN)`、`S家(Sgr)`、`I家(Inj)`），规避平台广告/限流误判，并升级为 6 张 3:4 高清卡片，逐款拆透 6 个具体在售代表型号的参数、优缺点与适用边界。*
+> *v3 升级说明：全套升级为 **9 张 1080×1440 高清卡片** + **6 款具体代表型号官方干净真机棚拍图**（一页一款深度实评），全部文字与标签严格采用小红书安全品牌代称（`V家(VFF)`、`S家(Sgr)`、`迪家(DKN)`、`I家(Inj)`），规避平台广告与限流误判。*
 
-## 6 张小红书 3:4 信息卡预览
+## 9 张小红书 3:4 信息卡预览
 
-| 01 · 封面总览 | 02 · 材质与参数 | 03 · 型号实评（上） |
+| 01 · 6款真机封面 | 02 · 5项硬参数排雷 | 03 · V家 KSO EVO |
 | :---: | :---: | :---: |
-| ![封面总览](./images/01-cover.png) | ![材质与参数](./images/02-params.png) | ![型号实评上](./images/03-models-a.png) |
+| ![封面](./images/01-cover.png) | ![选鞋攻略](./images/02-guide.png) | ![KSO EVO](./images/03-model-1.png) |
 
-| 04 · 型号实评（下） | 05 · 6款横评与避坑 | 06 · 场景速查清单 |
+| 04 · V家 V-Train 2.0 | 05 · S家 Fast I | 06 · V家 V-Alpha |
 | :---: | :---: | :---: |
-| ![型号实评下](./images/04-models-b.png) | ![6款横评与避坑](./images/05-compare.png) | ![场景速查清单](./images/06-checklist.png) |
+| ![V-Train 2.0](./images/04-model-2.png) | ![Fast I](./images/05-model-3.png) | ![V-Alpha](./images/06-model-4.png) |
+
+| 07 · V家 V-Run | 08 · V家 V-Aqua | 09 · 横评与5步铁律 |
+| :---: | :---: | :---: |
+| ![V-Run](./images/07-model-5.png) | ![V-Aqua](./images/08-model-6.png) | ![横评总结](./images/09-summary.png) |
 
 ## 各版本直达链接
 
-- **小红书直发版**（3 个备选标题 + 6 图顺序 + ≤1000 字干货正文 + 纯中性话题标签）：[xiaohongshu.md](./xiaohongshu.md)
-- **微信公众号 Markdown 深度版**：[wechat.md](./wechat.md)
+- **小红书 9 图直发版**（3 个备选标题 + 9 图顺序 + ≤1000 字干货正文 + 纯中性话题标签）：[xiaohongshu.md](./xiaohongshu.md)
+- **微信公众号 Markdown 图文深度版**（含 9 张成品卡与 6 款逐一拆解）：[wechat.md](./wechat.md)
 - **微信公众号一键复制富文本版**（100% 内联 CSS + GitHub Raw 图床）：[wechat.html](./wechat.html)
-- **卡片 HTML 源文件**：[`01-cover.html`](./cards/01-cover.html) · [`02-params.html`](./cards/02-params.html) · [`03-models-a.html`](./cards/03-models-a.html) · [`04-models-b.html`](./cards/04-models-b.html) · [`05-compare.html`](./cards/05-compare.html) · [`06-checklist.html`](./cards/06-checklist.html)
-- **成品配图目录**：[`images/`](./images/)（含主图 `hero.png` 及 6 张 1080×1440 高清卡片 PNG）
-
-## 本期 6 款具体代表型号覆盖
-
-1. **`V家(VFF) KSO EVO`**（约 ¥690–790）— 4.7mm 极薄 XS Trek 胶，室内健身与极简入门主力
-2. **`V家(VFF) V-Train 2.0`**（约 ¥890–1050）— 约 6mm XS Trek 胶 + 魔术贴，重训与综合体能专精
-3. **`S家(Sgr) 百元赤足鞋（Fast I / Vitality III）`**（约 ¥180–320）— 4–6mm 宽头零落差，低预算尝鲜线
-4. **`V家(VFF) V-Alpha`**（约 ¥800–1000）— 5.7mm Megagrip 湿地止滑胶，户外轻越野与多地形全能
-5. **`V家(VFF) V-Run`**（¥900–1100，大促常 ¥450–600）— 8.5mm 含 4mm EVA 中底，公路短距赤足跑过渡标杆
-6. **`V家(VFF) V-Aqua`**（约 ¥850–1000）— 5.7mm Megagrip + 底孔排水，专业溯溪桨板款（附浅滩平替 **`迪家(DKN) 宽头涉水鞋 120/500`** 约 ¥49–149 实测对比，以及 **`I家(Inj) 五指袜`** 搭配与除臭攻略）
+- **9 张卡片 HTML 源文件**：[`01-cover.html`](./cards/01-cover.html) · [`02-guide.html`](./cards/02-guide.html) · [`03-model-1.html`](./cards/03-model-1.html) · [`04-model-2.html`](./cards/04-model-2.html) · [`05-model-3.html`](./cards/05-model-3.html) · [`06-model-4.html`](./cards/06-model-4.html) · [`07-model-5.html`](./cards/07-model-5.html) · [`08-model-6.html`](./cards/08-model-6.html) · [`09-summary.html`](./cards/09-summary.html)
+- **真机实拍原图目录**：[`images/products/`](./images/products/)（`model-1.jpg` ~ `model-6.jpg`）
